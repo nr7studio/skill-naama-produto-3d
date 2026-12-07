@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prévia perfume 3D</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+<style>
+/* VOICE: sala de aprovação de agência, sóbria. IDEA: monitor de cliente.
+   PICTURE: o próprio player 9:16. COLOUR: vermelho profundo do comercial.
+   TYPE: Inter. LAYOUT: player à esquerda, cenas e curvas ao lado, empilha no celular. */
+:root{color-scheme:dark;--bg:#170304;--panel:#240607;--ink:#f3e9e8;--mut:#c9a6a3;--acc:#ff3b3b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(120% 80% at 30% 20%,#4a0a0c 0%,var(--bg) 60%);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;min-height:100vh}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(20px,4vw,48px);max-width:1100px;margin:0 auto;padding:clamp(20px,4vw,48px) max(5vw,16px)}
+.stage{background:#000;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px #0009}
+.load{aspect-ratio:9/16;display:grid;place-items:center;color:var(--mut)}
+h1{font-size:36px;line-height:1.05;margin:0 0 6px;font-weight:600}
+h2{font-size:17px;margin:28px 0 8px;font-weight:600}
+.mut{color:var(--mut);font-size:14px}
+ol{padding-left:20px;margin:18px 0 0}ol li{padding:6px 0;color:var(--mut)}ol li.on{color:var(--ink);font-weight:600}
+ol li.on::marker{color:var(--acc)}
+.curvas{list-style:none;padding:0;margin:0}.curvas li{padding:6px 0;border-bottom:1px solid #ffffff14;font-size:15px}
+.curvas b{color:var(--acc);font-weight:600;margin-right:6px}
+@media(max-width:760px){.wrap{grid-template-columns:minmax(0,1fr)}.stage{max-width:420px;margin:0 auto;width:100%}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="app.js"></script>
+</body>
+</html>
